@@ -1,7 +1,7 @@
 import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/favorites";
+const API_URL = "https://movie-library-backend-server.onrender.com/favorites";
 
 //  Async Thunks
 export const fetchFavorites = createAsyncThunk("favorites/fetchFavorites", async () => {

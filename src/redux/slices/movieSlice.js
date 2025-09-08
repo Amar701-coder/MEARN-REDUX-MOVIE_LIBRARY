@@ -1,7 +1,7 @@
 import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/movies";
+const API_URL = "https://movie-library-backend-server.onrender.com/movies";
 
 // 🔹 Async Thunks
 export const fetchMovies = createAsyncThunk("movies/fetchMovies", async () => {
